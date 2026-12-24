@@ -15,7 +15,7 @@ const el = (tag, cls, text) => {
 
 async function loadConfig() {
   try {
-    const res = await fetch("/config.json", { cache: "no-store" });
+    const res = await fetch("./config.json", { cache: "no-store" });
     if (res.ok) {
       const cfg = await res.json();
       apiBase = cfg.apiBase || DEFAULT_BASE;
